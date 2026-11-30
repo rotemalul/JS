@@ -3,7 +3,7 @@
 _Claude keeps this file up to date. Facts the user told us, preferences, rules for substitutes._
 
 ## Household
-- Lives in **מושב תאשור** (near Netivot). Online orders must deliver to Tashur — delivery fee matters in every comparison.
+- Lives in **מושב תאשור** (מועצה אזורית בני שמעון, south-east of Netivot). Online orders must deliver to Tashur — delivery fee matters in every comparison.
 - There is a baby/toddler: Pampers Premium VP (×3 per shop — Shufersal lists this barcode as size 6), Huggies wipes.
 - Big shops: ~₪1,100–1,300 per trip (receipts 05/11 and 13/11, about a week apart).
 
@@ -29,7 +29,7 @@ _Claude keeps this file up to date. Facts the user told us, preferences, rules f
 - Pays with MAX. Probably a Victory club member (to confirm). Yochananof club? (unknown)
 
 ## Open questions for the user
-- Which online stores deliver to Tashur, and what do they charge? (Shufersal, Rami Levy, Yochananof, Victory, Osher Ad)
+- Which online stores deliver to Tashur? Automated check failed (2026-11-30): chain sites block bots. Family to enter the address on each site. Known: most chains charge ₪35.90 since mid-2026; Yochananof online = pickup only (₪15); Victory free delivery on Sundays.
 - Is a 2-store split acceptable, and from what saving (default ₪25)?
 - "קוקטייל עוף מקוצב" at Yochananof — which cut is it (thighs+drumsticks? mixed)? Needed to compare online.
 - Unclear receipt lines: "פאדור 40 יח" (7290112005946), "קיסם+חרוט רוטאני 10" (7290016651362), "רוטב ... לסלט" (7290112964625).

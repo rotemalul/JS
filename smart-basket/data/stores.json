@@ -4,7 +4,7 @@
     "split_min_saving": 25,
     "home_city": "מושב תאשור (ליד נתיבות)",
     "_note": "split_min_saving: recommend splitting the order only if it saves at least this many ₪ after delivery fees",
-    "_delivery_note": "Family lives in Moshav Tashur: online stores must deliver there; physical stores need a drive to Netivot. Fill delivery_fee per store."
+    "_delivery_note": "Family lives in Moshav Tashur (Bnei Shimon Regional Council, SE of Netivot). Fees are 2026 press figures (₪35.90 at most chains); coverage of Tashur not yet confirmed."
   },
   "stores": [
     {
@@ -14,10 +14,11 @@
       "store_id": "413",
       "type": "online",
       "enabled": true,
-      "delivery_fee": 29.9,
+      "delivery_fee": 35.9,
       "free_delivery_above": null,
       "clubs": [],
-      "_verified": "2026-11-17 feed works; delivery fee is a placeholder – update"
+      "_verified": "2026-11-17 feed works; delivery fee is a placeholder – update",
+      "_delivery_to_tashur": "UNCONFIRMED – check by entering the Tashur address on the chain's site (2026-11-30)"
     },
     {
       "key": "shufersal-netivot",
@@ -38,8 +39,9 @@
       "store_id": "TODO",
       "type": "online",
       "enabled": false,
-      "delivery_fee": 29.9,
-      "_verified": "NOT YET – run: python -m basket stores find ramilevy-online אינטרנט  and put the store id"
+      "delivery_fee": 35.9,
+      "_verified": "NOT YET – run: python -m basket stores find ramilevy-online אינטרנט  and put the store id",
+      "_delivery_to_tashur": "UNCONFIRMED – check by entering the Tashur address on the chain's site (2026-11-30)"
     },
     {
       "key": "yochananof-netivot",
@@ -60,10 +62,11 @@
       "username": "yohananof",
       "chain_id": "7290803800003",
       "store_id": "TODO",
-      "type": "online",
+      "type": "pickup",
       "enabled": false,
-      "delivery_fee": 29.9,
-      "_verified": "NOT YET"
+      "delivery_fee": 15,
+      "_verified": "NOT YET",
+      "_note": "Nov 2026 comparison sites: no home delivery, branch pickup only (₪15)"
     },
     {
       "key": "osherad-online",
@@ -85,8 +88,10 @@
       "store_id": "TODO",
       "type": "online",
       "enabled": false,
-      "delivery_fee": 29.9,
-      "_verified": "NOT YET – laibcatalog.co.il was unreachable from the sandbox"
+      "delivery_fee": 35.9,
+      "_verified": "NOT YET – laibcatalog.co.il was unreachable from the sandbox",
+      "_delivery_to_tashur": "UNCONFIRMED – check by entering the Tashur address on the chain's site (2026-11-30)",
+      "_note": "Free delivery on Sundays per press reports; fee applies to orders above ₪250"
     },
     {
       "key": "victory-netivot",
