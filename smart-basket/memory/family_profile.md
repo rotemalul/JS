@@ -29,7 +29,7 @@ _Claude keeps this file up to date. Facts the user told us, preferences, rules f
 - Pays with MAX. Probably a Victory club member (to confirm). Yochananof club? (unknown)
 
 ## Open questions for the user
-- Which online stores deliver to Tashur? Automated check failed (2026-11-30): chain sites block bots. Family to enter the address on each site. Known: most chains charge ₪35.90 since mid-2026; Yochananof online = pickup only (₪15); Victory free delivery on Sundays.
+- Delivery to Tashur (supermarket-mcp, 2026-11-30): **Victory Online – yes** (on its published list, ₪35.90, min ₪250), **Shufersal Online – yes** (national coverage, not a settlement list), **Rami Levy – no**, also no: Hazi Hinam, Carrefour, Tiv Taam, Machsanei Hashuk, Keshet, Shuk Hair. Wolt venues not tested (need exact coordinates; +25% markup anyway). Yochananof online = pickup only.
 - Is a 2-store split acceptable, and from what saving (default ₪25)?
 - "קוקטייל עוף מקוצב" at Yochananof — which cut is it (thighs+drumsticks? mixed)? Needed to compare online.
 - Unclear receipt lines: "פאדור 40 יח" (7290112005946), "קיסם+חרוט רוטאני 10" (7290016651362), "רוטב ... לסלט" (7290112964625).
