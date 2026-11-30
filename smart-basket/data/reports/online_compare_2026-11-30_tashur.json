@@ -1,0 +1,1045 @@
+{
+  "generated": "2026-11-30",
+  "destination": "תאשור",
+  "sources": {
+    "shufersal-online": "supermarket-mcp (feed 2026-11-26) + own Shufersal feed for gaps",
+    "victory-online": "supermarket-mcp (feed 2026-11-28)"
+  },
+  "delivery_fee_assumed": 35.9,
+  "summary": {
+    "common_items": 56,
+    "shufersal_common": 1216.88,
+    "victory_common": 1265.01,
+    "paid_in_store_common": 1065.85,
+    "only_shufersal": 23,
+    "only_victory": 17,
+    "best_of_both_common": 1189.74
+  },
+  "caveats": [
+    "Victory produce/meat coverage in the MCP is partial (no listing found for tomato, cucumber, apples, avocado, banana, onion, ground beef) – not proof Victory lacks them",
+    "Weighted items repriced per kg from 1-kg MCP packs",
+    "corn-fresh excluded (bad match)"
+  ],
+  "rows": [
+    {
+      "product_id": "paper-cups",
+      "name": "כוסות נייר",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 2.9,
+      "paid_last": 2.9,
+      "shufersal_item": null,
+      "victory_item": "כוס נייר 2.5OZ פאלאס 50 יח`"
+    },
+    {
+      "product_id": "huggies-wipes",
+      "name": "מגבוני האגיס",
+      "status": "occasional",
+      "shufersal_online": 50.01,
+      "victory_online": null,
+      "paid_last": 59.7,
+      "shufersal_item": "מגב.האגיס ללא בישום 4*56",
+      "victory_item": null
+    },
+    {
+      "product_id": "touch-towels-6",
+      "name": "מגבות נייר טאצ' 6",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 10.9,
+      "paid_last": 10.9,
+      "shufersal_item": null,
+      "victory_item": "2 יחידות |‫מגבות נייר טאצ׳ 6 יחידות"
+    },
+    {
+      "product_id": "pads-40",
+      "name": "פדים 40 יח' (?)",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 44.9,
+      "paid_last": 39.9,
+      "shufersal_item": null,
+      "victory_item": "פיניש פאוור טבליות למדיח בניחוח מרענן 40 יחידות"
+    },
+    {
+      "product_id": "finish-salt-2kg",
+      "name": "פיניש מלח למדיח 2 ק\"ג",
+      "status": "occasional",
+      "shufersal_online": 30,
+      "victory_online": 43.8,
+      "paid_last": 25.0,
+      "shufersal_item": "פינש מלח למדיח 2 קג פיניש",
+      "victory_item": "פינש מלח למדיח 2 קג פיניש"
+    },
+    {
+      "product_id": "pampers-premium",
+      "name": "פמפרס פרימיום VP",
+      "status": "occasional",
+      "shufersal_online": 110,
+      "victory_online": 113.7,
+      "paid_last": 85.0,
+      "shufersal_item": "חיתולים פמפרס פרימיום מידה 6 - 22 יחידות",
+      "victory_item": "חיתולים פמפרס פרימיום מידה 6 - 22 יחידות"
+    },
+    {
+      "product_id": "toothpicks",
+      "name": "קיסמים (?)",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": null,
+      "paid_last": 15.9,
+      "shufersal_item": null,
+      "victory_item": null
+    },
+    {
+      "product_id": "asado",
+      "name": "אסאדו ללא עצם טרי",
+      "status": "occasional",
+      "shufersal_online": 159.8,
+      "victory_online": null,
+      "paid_last": 82.73,
+      "shufersal_item": "אסאדו עם עצם/קשתית",
+      "victory_item": null
+    },
+    {
+      "product_id": "beef-ground",
+      "name": "בשר בקר טחון טרי",
+      "status": "occasional",
+      "shufersal_online": 149.75,
+      "victory_online": null,
+      "paid_last": 137.28,
+      "shufersal_item": "טחון בקר טרי",
+      "victory_item": null
+    },
+    {
+      "product_id": "salmon-portions",
+      "name": "מנות סלמון נורווגי",
+      "status": "occasional",
+      "shufersal_online": 83.93,
+      "victory_online": 90.3,
+      "paid_last": 39.9,
+      "shufersal_item": "פילה סלמון טרי",
+      "victory_item": "פילה סלמון טרי"
+    },
+    {
+      "product_id": "hotdogs-yechiam",
+      "name": "נקניקיות עוף יחיעם",
+      "status": "occasional",
+      "shufersal_online": 28,
+      "victory_online": 34.9,
+      "paid_last": 28.9,
+      "shufersal_item": "נקניקיות עוף יחיעם - 1.5 ק״ג",
+      "victory_item": "נקניקיות עוף יחיעם - 1.5 ק״ג"
+    },
+    {
+      "product_id": "pastrami-hermon",
+      "name": "פסטרמה כפרית חרמון",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 33.9,
+      "paid_last": 27.9,
+      "shufersal_item": null,
+      "victory_item": "מארז חרמון עוף והודו ברביקיו+חרמון עוף והודו בדבש"
+    },
+    {
+      "product_id": "pargiyot",
+      "name": "פרגיות טריות",
+      "status": "occasional",
+      "shufersal_online": 28.56,
+      "victory_online": 27.68,
+      "paid_last": 30.9,
+      "shufersal_item": "פרגיות עוף טרי ארוז",
+      "victory_item": "פרגיות עוף טרי ארוז"
+    },
+    {
+      "product_id": "kabanos-garlic",
+      "name": "קבנוס בתיבול שום",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 11.9,
+      "paid_last": 11.9,
+      "shufersal_item": null,
+      "victory_item": "קבנוס בתיבול מעושן טירת צבי 120 גרם"
+    },
+    {
+      "product_id": "kabanos-135",
+      "name": "קבנוס מעודן 135 ג'",
+      "status": "occasional",
+      "shufersal_online": 12.9,
+      "victory_online": 12.9,
+      "paid_last": 10.9,
+      "shufersal_item": "זוגלובק קבנוס מעודן 135 גרם",
+      "victory_item": "זוגלובק קבנוס מעודן 135 גרם"
+    },
+    {
+      "product_id": "chicken-cocktail",
+      "name": "קוקטייל עוף מקוצב",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 113.7,
+      "paid_last": 95.11,
+      "shufersal_item": null,
+      "victory_item": "קוקטייל כרעיים עוף ארוז טרי"
+    },
+    {
+      "product_id": "roastbeef",
+      "name": "רוסטביף (מעדנייה)",
+      "status": "occasional",
+      "shufersal_online": 99.9,
+      "victory_online": null,
+      "paid_last": 14.1,
+      "shufersal_item": "רוסטביף מוכשר טרי",
+      "victory_item": null
+    },
+    {
+      "product_id": "apropo-50",
+      "name": "אפרופו 50 ג'",
+      "status": "occasional",
+      "shufersal_online": 16.5,
+      "victory_online": 15,
+      "paid_last": 13.5,
+      "shufersal_item": "אפרופו חטיף תירס אסם 50 גרם",
+      "victory_item": "אפרופו חטיף תירס אסם 50 גרם"
+    },
+    {
+      "product_id": "bisli-bbq-70",
+      "name": "ביסלי ברביקיו 70 ג'",
+      "status": "occasional",
+      "shufersal_online": 14.7,
+      "victory_online": 14.7,
+      "paid_last": 12.9,
+      "shufersal_item": "ביסלי חטיף בטעם ברביקין אסם 70 גרם",
+      "victory_item": "ביסלי חטיף בטעם ברביקין אסם 70 גרם"
+    },
+    {
+      "product_id": "bisli-pizza-70",
+      "name": "ביסלי פיצה 70 ג'",
+      "status": "occasional",
+      "shufersal_online": 14.7,
+      "victory_online": 14.7,
+      "paid_last": 12.9,
+      "shufersal_item": "ביסלי חטיף בטעם פיצה אסם 70 גרם",
+      "victory_item": "ביסלי חטיף בטעם פיצה אסם 70 גרם"
+    },
+    {
+      "product_id": "bamba-10pack",
+      "name": "במבה מארז 10*25 ג'",
+      "status": "occasional",
+      "shufersal_online": 29.8,
+      "victory_online": 33.8,
+      "paid_last": 22.0,
+      "shufersal_item": "במבה חטיף בוטנים אסם 10*25 גרם",
+      "victory_item": "במבה חטיף בוטנים אסם 10*25 גרם"
+    },
+    {
+      "product_id": "milka-milk",
+      "name": "מילקה שוקולד חלב",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 29.7,
+      "paid_last": 21.0,
+      "shufersal_item": null,
+      "victory_item": "מילקה שוקולד חלב עם אגוזים 90 גרם כשלפ"
+    },
+    {
+      "product_id": "gum-mint",
+      "name": "מסטיק בטעם מנטה",
+      "status": "occasional",
+      "shufersal_online": 40.0,
+      "victory_online": null,
+      "paid_last": 33.8,
+      "shufersal_item": "מסטיק אורביט ויט מנטה64ג",
+      "victory_item": null
+    },
+    {
+      "product_id": "cheetos-crunch-cheese",
+      "name": "ציטוס קראנץ' גבינה",
+      "status": "occasional",
+      "shufersal_online": 12.9,
+      "victory_online": 11.7,
+      "paid_last": 12.9,
+      "shufersal_item": "צ'יטוס קראנצ'י בטעם גבינה - חלבי",
+      "victory_item": "צ'יטוס קראנצ'י בטעם גבינה - חלבי"
+    },
+    {
+      "product_id": "actimel",
+      "name": "אקטימל (מארז)",
+      "status": "core",
+      "shufersal_online": 34.9,
+      "victory_online": 37.9,
+      "paid_last": 32.9,
+      "shufersal_item": "אקטימל משקה יוגורט פרוביוטי במתיקות מעודנת - 16 יח׳",
+      "victory_item": "אקטימל משקה יוגורט פרוביוטי במתיקות מעודנת - 16 יח׳"
+    },
+    {
+      "product_id": "eggs-12",
+      "name": "ביצים L 12",
+      "status": "occasional",
+      "shufersal_online": 14.54,
+      "victory_online": 14.54,
+      "paid_last": 14.54,
+      "shufersal_item": "קרטון ‫ביצים רגילות L יח׳ 12 - מחיר מפוקח",
+      "victory_item": "קרטון ‫ביצים רגילות L יח׳ 12 - מחיר מפוקח"
+    },
+    {
+      "product_id": "cream-cheese-5-250",
+      "name": "גבינה לבנה/קרם גבינה 5% 250 ג' (סקי)",
+      "status": "core",
+      "shufersal_online": 11.74,
+      "victory_online": 11.74,
+      "paid_last": 11.74,
+      "shufersal_item": "גבינת סקי 250 גרם 5% שטראוס | מוצר בפיקוח",
+      "victory_item": "גבינת סקי 250 גרם 5% שטראוס | מוצר בפיקוח"
+    },
+    {
+      "product_id": "cheese-triangles-naama",
+      "name": "גבינה מותכת משולשים נעמה",
+      "status": "occasional",
+      "shufersal_online": 22.3,
+      "victory_online": 21.9,
+      "paid_last": 24.9,
+      "shufersal_item": "נעמה גבינה מותכת 25% שומן - 16 יחידות",
+      "victory_item": "נעמה גבינה מותכת 25% שומן - 16 יחידות"
+    },
+    {
+      "product_id": "yellow-cheese-28",
+      "name": "גבינה צהובה 28% (ארוזה)",
+      "status": "occasional",
+      "shufersal_online": 38.9,
+      "victory_online": 39.9,
+      "paid_last": 39.0,
+      "shufersal_item": "גב.צהובה סמי28% בד\"צ600ג",
+      "victory_item": "גבינת עמק 28% סמי חצי קשה 600 גרם בד\"ץ"
+    },
+    {
+      "product_id": "halloumi",
+      "name": "גבינת חלומי 24%",
+      "status": "occasional",
+      "shufersal_online": 22.9,
+      "victory_online": 29.9,
+      "paid_last": 22.9,
+      "shufersal_item": "גבינת חלומי 24% מחלב בקר 200 גר גד",
+      "victory_item": "גבינת חלומי 24% מחלב בקר 200 גר גד"
+    },
+    {
+      "product_id": "danone-strawberry",
+      "name": "דנונה תות 3%",
+      "status": "occasional",
+      "shufersal_online": 9,
+      "victory_online": 9.8,
+      "paid_last": 7.8,
+      "shufersal_item": "יוגורט דנונה תות 3% שומן 150 מ\"ל",
+      "victory_item": "יוגורט דנונה תות 3% שומן 150 מ\"ל"
+    },
+    {
+      "product_id": "milk-tnuva-3-carton",
+      "name": "חלב תנובה 3% קרטון 1 ל'",
+      "status": "core",
+      "shufersal_online": 29.4,
+      "victory_online": 29.4,
+      "paid_last": 29.4,
+      "shufersal_item": "חלב תנובה מהדרין 3% 1 ליטר | מוצר בפיקוח",
+      "victory_item": "חלב תנובה מהדרין 3% 1 ליטר | מוצר בפיקוח"
+    },
+    {
+      "product_id": "butter-tnuva-200",
+      "name": "חמאה תנובה 200 ג'",
+      "status": "occasional",
+      "shufersal_online": 9.9,
+      "victory_online": 9.9,
+      "paid_last": 9.5,
+      "shufersal_item": "חמאה 200גרם רגיל מהדרין תנובה.",
+      "victory_item": "חמאה 200גרם רגיל מהדרין תנובה."
+    },
+    {
+      "product_id": "deli-mozzarella",
+      "name": "מוצרלה (מעדנייה)",
+      "status": "occasional",
+      "shufersal_online": 69,
+      "victory_online": null,
+      "paid_last": 9.12,
+      "shufersal_item": "גבינת מוצרלה 21% במשקל",
+      "victory_item": null
+    },
+    {
+      "product_id": "mozzarella-baby",
+      "name": "מוצרלה בייבי",
+      "status": "occasional",
+      "shufersal_online": 17.9,
+      "victory_online": 19.9,
+      "paid_last": 19.9,
+      "shufersal_item": "גבינת מוצרלה בייבי 18% גד 150 גרם",
+      "victory_item": "גבינת מוצרלה בייבי 18% גד 150 גרם"
+    },
+    {
+      "product_id": "pudding-vanilla",
+      "name": "מעדן וניל 125 ג'",
+      "status": "occasional",
+      "shufersal_online": 14,
+      "victory_online": 13.2,
+      "paid_last": 13.2,
+      "shufersal_item": "מעדן הגולן וניל בודד 125גר",
+      "victory_item": "מעדן הגולן וניל בודד 125גר"
+    },
+    {
+      "product_id": "pudding-chocolate",
+      "name": "מעדן שוקולד 125 ג' (הגולן)",
+      "status": "core",
+      "shufersal_online": 14,
+      "victory_online": 13.2,
+      "paid_last": 11.6,
+      "shufersal_item": "מעדן הגולן מעדן חלב בטעם שוקולד",
+      "victory_item": "מעדן הגולן מעדן חלב בטעם שוקולד"
+    },
+    {
+      "product_id": "symphonia-200",
+      "name": "סימפוניה 200 ג'",
+      "status": "occasional",
+      "shufersal_online": 11,
+      "victory_online": 10.9,
+      "paid_last": 11.2,
+      "shufersal_item": "סימפוניה גבינת שמנת עירית 5% שטראוס 200 גרם",
+      "victory_item": "סימפוניה גבינת שמנת עירית 5% שטראוס 200 גרם"
+    },
+    {
+      "product_id": "symphonia-olives",
+      "name": "סימפוניה זיתים 5%",
+      "status": "occasional",
+      "shufersal_online": 11,
+      "victory_online": 10.9,
+      "paid_last": 11.2,
+      "shufersal_item": "סימפוניה גבינה במרקם שמנת עם זיתים ירוקים 5%",
+      "victory_item": "סימפוניה גבינה במרקם שמנת עם זיתים ירוקים 5%"
+    },
+    {
+      "product_id": "deli-emek-28",
+      "name": "עמק פרוס 28% (מעדנייה)",
+      "status": "occasional",
+      "shufersal_online": 52.85,
+      "victory_online": null,
+      "paid_last": 14.27,
+      "shufersal_item": "גבינה צהובה חריץ עמק 28% במשקל",
+      "victory_item": null
+    },
+    {
+      "product_id": "deli-tzfatit",
+      "name": "צפתית 5% (מעדנייה)",
+      "status": "occasional",
+      "shufersal_online": 70,
+      "victory_online": null,
+      "paid_last": 17.17,
+      "shufersal_item": "גבינה צפתית 5% במשקל",
+      "victory_item": null
+    },
+    {
+      "product_id": "cottage-5",
+      "name": "קוטג' 5% 250 ג'",
+      "status": "occasional",
+      "shufersal_online": 6.1,
+      "victory_online": 6.1,
+      "paid_last": 6.1,
+      "shufersal_item": "קוטג' תנובה 5% שומן 250 ג' בד\"צ",
+      "victory_item": "קוטג' תנובה 5% שומן 250 ג' בד\"צ"
+    },
+    {
+      "product_id": "deli-kashkaval",
+      "name": "קשקבל (מעדנייה)",
+      "status": "occasional",
+      "shufersal_online": 24.9,
+      "victory_online": 24.9,
+      "paid_last": 24.2,
+      "shufersal_item": "גבינת קשקבל 25% וילי פוד 225 גרם",
+      "victory_item": "גבינת קשקבל 25% וילי פוד 225 גרם"
+    },
+    {
+      "product_id": "cooking-cream-15",
+      "name": "שמנת לבישול 15%",
+      "status": "occasional",
+      "shufersal_online": 9.9,
+      "victory_online": 10.9,
+      "paid_last": 10.9,
+      "shufersal_item": "שמנת לבישול השף הלבן 15% שומן 250 מ\"ל",
+      "victory_item": "שמנת לבישול השף הלבן 15% שומן 250 מ\"ל"
+    },
+    {
+      "product_id": "avocado",
+      "name": "אבוקדו",
+      "status": "core",
+      "shufersal_online": 9.9,
+      "victory_online": null,
+      "paid_last": 3.75,
+      "shufersal_item": "אבוקדו ארוז ברשת",
+      "victory_item": null
+    },
+    {
+      "product_id": "pineapple",
+      "name": "אננס",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": null,
+      "paid_last": 10.54,
+      "shufersal_item": null,
+      "victory_item": null
+    },
+    {
+      "product_id": "persimmon",
+      "name": "אפרסמון",
+      "status": "occasional",
+      "shufersal_online": 14.14,
+      "victory_online": 12.56,
+      "paid_last": 12.0,
+      "shufersal_item": "אפרסמון 65",
+      "victory_item": "אפרסמון ישראל"
+    },
+    {
+      "product_id": "banana",
+      "name": "בננות",
+      "status": "occasional",
+      "shufersal_online": 23.8,
+      "victory_online": null,
+      "paid_last": 8.65,
+      "shufersal_item": "בננה",
+      "victory_item": null
+    },
+    {
+      "product_id": "onion",
+      "name": "בצל יבש",
+      "status": "occasional",
+      "shufersal_online": 11.8,
+      "victory_online": null,
+      "paid_last": 6.67,
+      "shufersal_item": "בצל יבש",
+      "victory_item": null
+    },
+    {
+      "product_id": "coriander",
+      "name": "כוסברה (צרור)",
+      "status": "occasional",
+      "shufersal_online": 4.9,
+      "victory_online": 3.9,
+      "paid_last": 3.9,
+      "shufersal_item": "כוסברה ארוזה (ק)",
+      "victory_item": "כוסברה ארוזה מרינה יחידה"
+    },
+    {
+      "product_id": "cauliflower",
+      "name": "כרובית",
+      "status": "occasional",
+      "shufersal_online": 10.9,
+      "victory_online": 10.9,
+      "paid_last": 9.9,
+      "shufersal_item": "כרובית ארוזה",
+      "victory_item": "כרובית ישראל"
+    },
+    {
+      "product_id": "melon",
+      "name": "מלון",
+      "status": "occasional",
+      "shufersal_online": 12.97,
+      "victory_online": 10.79,
+      "paid_last": 6.43,
+      "shufersal_item": "מלון גולדן סוויט",
+      "victory_item": "מלון ישראל"
+    },
+    {
+      "product_id": "cucumber",
+      "name": "מלפפונים",
+      "status": "core",
+      "shufersal_online": 15.8,
+      "victory_online": null,
+      "paid_last": 4.88,
+      "shufersal_item": "מלפפון",
+      "victory_item": null
+    },
+    {
+      "product_id": "tomato",
+      "name": "עגבניות",
+      "status": "core",
+      "shufersal_online": 8.9,
+      "victory_online": null,
+      "paid_last": 4.61,
+      "shufersal_item": "שמיר גומי יחידה",
+      "victory_item": null
+    },
+    {
+      "product_id": "grapes-white",
+      "name": "ענבים לבנים",
+      "status": "occasional",
+      "shufersal_online": 33.2,
+      "victory_online": 32.01,
+      "paid_last": 25.95,
+      "shufersal_item": "ענבים ירוקים /טלי",
+      "victory_item": "ענבים ירוקים ישראל"
+    },
+    {
+      "product_id": "hot-pepper",
+      "name": "פלפל חריף",
+      "status": "occasional",
+      "shufersal_online": 10.9,
+      "victory_online": null,
+      "paid_last": 1.87,
+      "shufersal_item": "פלפל חריף",
+      "victory_item": null
+    },
+    {
+      "product_id": "garlic-peeled-170",
+      "name": "שום קלוף 170 ג'",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 11.9,
+      "paid_last": 9.9,
+      "shufersal_item": null,
+      "victory_item": "שום קלוף רננים א.אדמ"
+    },
+    {
+      "product_id": "potato-red",
+      "name": "תפוחי אדמה אדומים",
+      "status": "occasional",
+      "shufersal_online": 29.7,
+      "victory_online": 17.29,
+      "paid_last": 17.29,
+      "shufersal_item": "תפוח אדמה לבן דוד משה",
+      "victory_item": "תפוח אדמה לאפייה אדום"
+    },
+    {
+      "product_id": "apples",
+      "name": "תפוחי עץ",
+      "status": "core",
+      "shufersal_online": 44.7,
+      "victory_online": null,
+      "paid_last": 27.65,
+      "shufersal_item": "תפוח עץ מוזהב 70",
+      "victory_item": null
+    },
+    {
+      "product_id": "rolls-10",
+      "name": "10 לחמניות בשקית",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 13.9,
+      "paid_last": 13.9,
+      "shufersal_item": null,
+      "victory_item": "לחמניות מאפיית ברמן 10 * 75 גרם"
+    },
+    {
+      "product_id": "jachnun",
+      "name": "ג'חנון צנעני 900 ג'",
+      "status": "occasional",
+      "shufersal_online": 19.9,
+      "victory_online": 19.9,
+      "paid_last": 19.9,
+      "shufersal_item": "ג'חנון צנעני 900 גרם",
+      "victory_item": "ג'חנון צנעני 900 גרם"
+    },
+    {
+      "product_id": "tortilla-378",
+      "name": "טורטיה 378 ג' (אבא)",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 19.8,
+      "paid_last": 15.0,
+      "shufersal_item": null,
+      "victory_item": "האופה– טורטייה שישייה. קוטר 25 ס\"מ. משקל נקי 372 גרם"
+    },
+    {
+      "product_id": "bread-angel-sliced",
+      "name": "לחם אחיד פרוס אנג'ל",
+      "status": "occasional",
+      "shufersal_online": 10.05,
+      "victory_online": null,
+      "paid_last": 8.4,
+      "shufersal_item": "לחם אחיד פרוס 900 גרם",
+      "victory_item": null
+    },
+    {
+      "product_id": "pita-berman",
+      "name": "מארז פיתות ברמן",
+      "status": "occasional",
+      "shufersal_online": 15.9,
+      "victory_online": 15.9,
+      "paid_last": 15.9,
+      "shufersal_item": "מארז פיתות עננים רכות במיוחד מאפית ברמן 8 * 105 גרם",
+      "victory_item": "מארז פיתות עננים רכות במיוחד מאפית ברמן 8 * 105 גרם"
+    },
+    {
+      "product_id": "malawach-alpha",
+      "name": "מלוואח אלפא 700 ג'",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": null,
+      "paid_last": 9.9,
+      "shufersal_item": null,
+      "victory_item": null
+    },
+    {
+      "product_id": "pita-yemeni",
+      "name": "פיתה תימנית",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 16.9,
+      "paid_last": 15.9,
+      "shufersal_item": null,
+      "victory_item": "פיתה תימניתעגולה 10יח מגוון שיווק והפצת"
+    },
+    {
+      "product_id": "crackers-onion",
+      "name": "קרקר בצל אסם 250 ג'",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 12.9,
+      "paid_last": 12.9,
+      "shufersal_item": null,
+      "victory_item": "קרקר בצל אסם - 250 גרם"
+    },
+    {
+      "product_id": "crackers-piquant",
+      "name": "קרקר פיקנטי 250 ג'",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 10.9,
+      "paid_last": 10.9,
+      "shufersal_item": null,
+      "victory_item": "קרקר קלאסי אסם - 250 גרם"
+    },
+    {
+      "product_id": "tirosh-red-1l",
+      "name": "מיץ ענבים תירוש אדום 1 ל'",
+      "status": "occasional",
+      "shufersal_online": 19.9,
+      "victory_online": 19.9,
+      "paid_last": 19.6,
+      "shufersal_item": "מיץ תירוש ענבים אדום 100% טבעי 1 ליטר יקבי כרמל",
+      "victory_item": "מיץ תירוש ענבים אדום 100% טבעי 1 ליטר יקבי כרמל"
+    },
+    {
+      "product_id": "orange-juice-2l",
+      "name": "מיץ תפוזים סחוט 2 ל'",
+      "status": "occasional",
+      "shufersal_online": 31.9,
+      "victory_online": 34.9,
+      "paid_last": 34.6,
+      "shufersal_item": "פריגת תפוזים סחוט טבעי בקבוק - 2 ליטר",
+      "victory_item": "פריגת תפוזים סחוט טבעי בקבוק - 2 ליטר"
+    },
+    {
+      "product_id": "coke-zero-1.5-6",
+      "name": "קוקה קולה זירו 1.5 ל' שישייה",
+      "status": "core",
+      "shufersal_online": 95.8,
+      "victory_online": null,
+      "paid_last": 91.8,
+      "shufersal_item": "קוקה קולה זירו 6*1.5 ל",
+      "victory_item": null
+    },
+    {
+      "product_id": "coke-cans-6",
+      "name": "שישיית פחיות קוקה קולה",
+      "status": "occasional",
+      "shufersal_online": 38.0,
+      "victory_online": null,
+      "paid_last": 40.2,
+      "shufersal_item": "קוקה קולה זירו 330*6 מ\"ל",
+      "victory_item": null
+    },
+    {
+      "product_id": "pizza-bites",
+      "name": "נשנושי פיצה מרגריטה",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": null,
+      "paid_last": 39.8,
+      "shufersal_item": null,
+      "victory_item": null
+    },
+    {
+      "product_id": "edamame",
+      "name": "פולי סויה אדממה 454 ג'",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 16,
+      "paid_last": 15.0,
+      "shufersal_item": null,
+      "victory_item": "אדממה פולי סויה ירוקים בתרמילים מוקפאים 454 גרם"
+    },
+    {
+      "product_id": "ravioli-cheese",
+      "name": "רביולי במילוי גבינה",
+      "status": "occasional",
+      "shufersal_online": 39.8,
+      "victory_online": 41.8,
+      "paid_last": 32.0,
+      "shufersal_item": "רביולי במילוי גבינות 400 גר פסטות שטראוס",
+      "victory_item": "רביולי במילוי גבינות 400 גר פסטות שטראוס"
+    },
+    {
+      "product_id": "rice-persian",
+      "name": "אורז פרסי 1 ק\"ג",
+      "status": "occasional",
+      "shufersal_online": 10.9,
+      "victory_online": null,
+      "paid_last": 6.9,
+      "shufersal_item": "אורז פרסי 1 ק\"ג",
+      "victory_item": null
+    },
+    {
+      "product_id": "rice-paper",
+      "name": "דפי אורז מרובעים",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": null,
+      "paid_last": 11.9,
+      "shufersal_item": null,
+      "victory_item": null
+    },
+    {
+      "product_id": "olive-rings-green",
+      "name": "טבעות זיתים ירוקים",
+      "status": "occasional",
+      "shufersal_online": 29.8,
+      "victory_online": 29.8,
+      "paid_last": 27.8,
+      "shufersal_item": "טבעות זיתים מוטולה 560 גרם",
+      "victory_item": "טבעות זיתים מוטולה 560 גרם"
+    },
+    {
+      "product_id": "tuna-starkist",
+      "name": "טונה סטארקיסט בשמן (רביעייה)",
+      "status": "occasional",
+      "shufersal_online": 51.8,
+      "victory_online": 51.8,
+      "paid_last": 49.8,
+      "shufersal_item": "‫מארז רביעיית טונה בשמן סטארקיסט , 160 גרם",
+      "victory_item": "‫מארז רביעיית טונה בשמן סטארקיסט , 160 גרם"
+    },
+    {
+      "product_id": "sauerkraut",
+      "name": "כרוב כבוש בית השיטה",
+      "status": "occasional",
+      "shufersal_online": 10.9,
+      "victory_online": null,
+      "paid_last": 8.9,
+      "shufersal_item": "כרוב כבוש בית השיטה 560",
+      "victory_item": null
+    },
+    {
+      "product_id": "chestnuts-roasted",
+      "name": "ערמונים שלמים קלויים",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 12,
+      "paid_last": 12.0,
+      "shufersal_item": null,
+      "victory_item": "ערמונים שלמים קלויים וקלופים 100 גר"
+    },
+    {
+      "product_id": "cornflakes-alufim",
+      "name": "קורנפלקס אלופים",
+      "status": "occasional",
+      "shufersal_online": 39.8,
+      "victory_online": 43.8,
+      "paid_last": 39.8,
+      "shufersal_item": "דגני בוקר קורנפלקס אלופים בד\"צ - 850 גרם",
+      "victory_item": "דגני בוקר קורנפלקס אלופים בד\"צ - 850 גרם"
+    },
+    {
+      "product_id": "dressing-1000-island",
+      "name": "רוטב אלף האיים",
+      "status": "occasional",
+      "shufersal_online": 15.5,
+      "victory_online": 13.9,
+      "paid_last": 12.9,
+      "shufersal_item": "אסם רוטב אלף האיים חדש לסלט 9*290גרם",
+      "victory_item": "אסם רוטב אלף האיים חדש לסלט 9*290גרם"
+    },
+    {
+      "product_id": "dressing-salad",
+      "name": "רוטב לסלט",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": null,
+      "paid_last": 12.9,
+      "shufersal_item": null,
+      "victory_item": null
+    },
+    {
+      "product_id": "tomato-paste",
+      "name": "רוטב עגבניות מרוכז (רסק)",
+      "status": "occasional",
+      "shufersal_online": 11.6,
+      "victory_online": 11.6,
+      "paid_last": 11.6,
+      "shufersal_item": "רוטב עגבניות מרוכז מאוד 100 גרם פריניר",
+      "victory_item": "רוטב עגבניות מרוכז מאוד 100 גרם פריניר"
+    },
+    {
+      "product_id": "chickpeas-can",
+      "name": "שימורי גרגירי חומוס (סוגת)",
+      "status": "occasional",
+      "shufersal_online": 7.9,
+      "victory_online": 7.9,
+      "paid_last": 5.0,
+      "shufersal_item": "סוגת גרגרי חומוס מבושלים ומוכנים לאכילה",
+      "victory_item": "סוגת גרגרי חומוס מבושלים ומוכנים לאכילה"
+    },
+    {
+      "product_id": "beans-white-can",
+      "name": "שימורי שעועית לבנה (סוגת)",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 7.9,
+      "paid_last": 5.0,
+      "shufersal_item": null,
+      "victory_item": "שימורי שעועית לבנה ברוטב עגבניות 420 גרם"
+    },
+    {
+      "product_id": "canola-oil",
+      "name": "שמן קנולה מזוכך",
+      "status": "occasional",
+      "shufersal_online": null,
+      "victory_online": 25.8,
+      "paid_last": 19.8,
+      "shufersal_item": null,
+      "victory_item": "שמן קנולה מילומור 1 ליטר"
+    },
+    {
+      "product_id": "corn-can-410",
+      "name": "תירס צעיר שלם 410 ג'",
+      "status": "occasional",
+      "shufersal_online": 15,
+      "victory_online": 15.8,
+      "paid_last": 15.8,
+      "shufersal_item": "תירס צעיר שלם וילי פוד 210 גרם",
+      "victory_item": "תירס צעיר שלם וילי פוד 210 גרם"
+    },
+    {
+      "product_id": "spice-tbul-fish",
+      "name": "T-BUL לדגים 90 גרם",
+      "status": "occasional",
+      "shufersal_online": 13.9,
+      "victory_online": 12.9,
+      "paid_last": 9.9,
+      "shufersal_item": "T-BUL תערובת תיבול לדגים",
+      "victory_item": "T-BUL תערובת תיבול לדגים"
+    },
+    {
+      "product_id": "oregano",
+      "name": "אורגנו",
+      "status": "occasional",
+      "shufersal_online": 11.9,
+      "victory_online": 11.5,
+      "paid_last": 9.9,
+      "shufersal_item": "מיכל גדול אורגנו 40 גרם",
+      "victory_item": "מיכל גדול אורגנו 40 גרם"
+    },
+    {
+      "product_id": "baharat",
+      "name": "בהרט לבישול 80 גרם",
+      "status": "occasional",
+      "shufersal_online": 11.9,
+      "victory_online": 11.9,
+      "paid_last": 9.9,
+      "shufersal_item": "בהרט לבישול 80 גרם מיכל גדול",
+      "victory_item": "בהרט לבישול 80 גרם מיכל גדול"
+    },
+    {
+      "product_id": "turmeric",
+      "name": "כורכום",
+      "status": "occasional",
+      "shufersal_online": 15.8,
+      "victory_online": null,
+      "paid_last": 19.8,
+      "shufersal_item": "כורכום טחון בשקית 100גרם",
+      "victory_item": null
+    },
+    {
+      "product_id": "cumin",
+      "name": "כמון טחון",
+      "status": "occasional",
+      "shufersal_online": 20.7,
+      "victory_online": 32.7,
+      "paid_last": 19.8,
+      "shufersal_item": "כמון טחון שקית 80 גרם",
+      "victory_item": "כמון טחון שקית 80 גרם"
+    },
+    {
+      "product_id": "pepper-white",
+      "name": "פלפל לבן טחון",
+      "status": "occasional",
+      "shufersal_online": 10,
+      "victory_online": 11.9,
+      "paid_last": 9.9,
+      "shufersal_item": "פלפל לבן טחון 40 גרם מיכל קטן",
+      "victory_item": "פלפל לבן טחון 40 גרם מיכל קטן"
+    },
+    {
+      "product_id": "pepper-black",
+      "name": "פלפל שחור טחון",
+      "status": "occasional",
+      "shufersal_online": 25.0,
+      "victory_online": null,
+      "paid_last": 29.8,
+      "shufersal_item": "פלפל שחור טחון במיכל 160",
+      "victory_item": null
+    },
+    {
+      "product_id": "paprika-sweet",
+      "name": "פפריקה מתוקה",
+      "status": "occasional",
+      "shufersal_online": 17.7,
+      "victory_online": null,
+      "paid_last": 19.8,
+      "shufersal_item": "פפריקה מתוקה בשקית80גרם",
+      "victory_item": null
+    },
+    {
+      "product_id": "garlic-granules",
+      "name": "שום גבישי",
+      "status": "occasional",
+      "shufersal_online": 11.9,
+      "victory_online": 12.9,
+      "paid_last": 10.9,
+      "shufersal_item": "שום גבישי 120",
+      "victory_item": "שום גבישי 120"
+    },
+    {
+      "product_id": "spice-grill-chicken",
+      "name": "תבלין גריל עוף 120 גרם",
+      "status": "occasional",
+      "shufersal_online": 11.9,
+      "victory_online": 11.9,
+      "paid_last": 9.9,
+      "shufersal_item": "מיכל גדול גריל עוף 120 גרם",
+      "victory_item": "מיכל גדול גריל עוף 120 גרם"
+    },
+    {
+      "product_id": "spice-garlic-bread",
+      "name": "תערובת לחם שום 100 גרם",
+      "status": "occasional",
+      "shufersal_online": 11.9,
+      "victory_online": 12.9,
+      "paid_last": 9.9,
+      "shufersal_item": "תערובת לחם שום 100 גרם",
+      "victory_item": "תערובת לחם שום 100 גרם"
+    },
+    {
+      "product_id": "spice-pargiyot",
+      "name": "תערובת תיבול לפרגיות",
+      "status": "occasional",
+      "shufersal_online": 11.9,
+      "victory_online": 11.9,
+      "paid_last": 9.9,
+      "shufersal_item": "פרגית תיבול 100גרם מיכל גדול",
+      "victory_item": "פרגית תיבול 100גרם מיכל גדול"
+    },
+    {
+      "product_id": "spice-ktzitzot",
+      "name": "תערובת תיבול לקציצות",
+      "status": "occasional",
+      "shufersal_online": 11.9,
+      "victory_online": 11.9,
+      "paid_last": 9.9,
+      "shufersal_item": "קציצות המבורגר קבב תערובת תיבול 100גרם מיכל גדול",
+      "victory_item": "קציצות המבורגר קבב תערובת תיבול 100גרם מיכל גדול"
+    }
+  ]
+}

@@ -83,16 +83,17 @@
     {
       "key": "victory-online",
       "name": "ויקטורי אונליין",
-      "source": "laib",
+      "source": null,
       "chain_id": "7290696200003",
       "store_id": "TODO",
       "type": "online",
-      "enabled": false,
+      "enabled": true,
       "delivery_fee": 35.9,
       "_verified": "NOT YET – laibcatalog.co.il was unreachable from the sandbox",
       "_delivery_to_tashur": "YES – Tashur is on Victory's published city list (verified) per supermarket-mcp 2026-11-30; min order ₪250",
-      "_note": "Free delivery on Sundays per press reports; fee applies to orders above ₪250",
-      "min_order": 250
+      "_note": "Enabled 2026-11-30. laibcatalog feed unreachable from sandbox, so prices come via supermarket-mcp; Python fetch skips it. Free delivery on Sundays per press; min ₪250.",
+      "min_order": 250,
+      "price_source": "supermarket-mcp (service slug victory-online)"
     },
     {
       "key": "victory-netivot",

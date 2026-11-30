@@ -111,3 +111,12 @@ check it with `basket offers` and tell the user.
 - Every behaviour change → a test in `tests/`. Run `python -m pytest -q` before committing.
 - JSON files are UTF-8 with `ensure_ascii=False` (Hebrew stays readable in diffs).
 - This folder is meant to move to its own repository — keep all paths relative to the project root.
+
+## supermarket-mcp (connected 2026-11-30)
+
+An MCP server with online-storefront prices and delivery areas. Use it for:
+- **who delivers to the family** (`list_delivery_options`, city `תאשור` — the street address is not geocoded);
+- **Victory Online prices** (`optimize_delivery`, `response_detail: "standard"`, pin items by `gtin`), since laibcatalog is unreachable.
+Pitfalls seen: generic produce queries resolve to organic/cherry/baby-food items; weighted items are priced as whole 1-kg packs
+(recompute per kg × our need); Victory has no listing for many produce items. Pin `product_id`s from a `preview` call and check names.
+Latest comparison: `data/reports/online_compare_2026-11-30_tashur.json`.
